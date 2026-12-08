@@ -1,0 +1,6 @@
+{
+  "appId": "com.rachid.omegagest",
+  "appName": "OmegaGest",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
